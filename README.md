@@ -65,7 +65,7 @@ I'm a **full-stack engineer** and **AI engineer** working as a **freelancer**. I
 ## ⚡ Recent activity
 
 <!--START_SECTION:activity-->
-_This list fills in after the first workflow run._
+_No recent public activity._
 <!--END_SECTION:activity-->
 
 ---
