@@ -1,6 +1,4 @@
-## 👋 Hello, I'm Baraa
-
-💻 JavaScript Full-Stack Engineer / Freelancer<br>
+💻 AI & Full-Stack Engineer / Freelancer<br>
 👨‍💻 Lifelong Learner<br>
 ⚡ "_Code. Build. Learn. Repeat_"<br>
 
