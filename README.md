@@ -1,51 +1,77 @@
-💻 AI & Full-Stack Engineer / Freelancer<br>
-👨‍💻 Lifelong Learner<br>
-⚡ "_Code. Build. Learn. Repeat_"<br>
+<div align="center">
 
-## Tech
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
+  <img src="./assets/banner-light.svg" alt="Baraa El Hajj: Full-Stack Engineer, AI Engineer and Freelancer" width="100%">
+</picture>
 
-<p>
-    <span>
-    ❤️ React.js &nbsp;&nbsp;
-    ⚡ JavaScript &nbsp;&nbsp;
-    🌙 Next.js &nbsp;&nbsp;
-    🌿 Node.js &nbsp;&nbsp;
-    🎨 Tailwind CSS &nbsp;&nbsp;
-    🚀 Express.js &nbsp;&nbsp;
-    💠 Chakra UI &nbsp;&nbsp;
-    🌸 Sera UI &nbsp;&nbsp;
-    📄 HTML &nbsp;&nbsp;
-    🎨 CSS &nbsp;&nbsp;
-    🧭 Git &nbsp;&nbsp;
-    📦 npm &nbsp;&nbsp;
-    💻 Supabase &nbsp;&nbsp;
-    🍃 MongoDB &nbsp;&nbsp;
-    🗄️ MySQL &nbsp;&nbsp;
-    📦 yarn &nbsp;&nbsp;
-    🔌 APIs &nbsp;&nbsp;
-    🔥 Firebase
-    </span>
-</p>
-
-## Blog
-
-Coming soon.. Stay tuned!
-
-<!-- - [Title](#link) -->
-
-## Stats
-
-![ProfileViews](https://komarev.com/ghpvc/?username=baraa-elhajj&color=0e75b6&style=flat)
 <br>
-| ![Profile Summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=baraa-elhajj&theme=github_dark) | [![GitHub Streak](https://streak-stats.demolab.com/?user=baraa-elhajj&theme=dark)](https://git.io/streak-stats) |
-|-----------------|---------------|
 
-## Reach Out
+[![Portfolio](https://img.shields.io/badge/Portfolio-4F46E5?style=for-the-badge&logo=googlechrome&logoColor=white)](https://baraa-elhajj.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/baraa-elhajj)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:baraa.w.hajj@gmail.com)
 
-Feel  free to reach out to me on any of the following platforms:
+</div>
 
-[![GitHub](https://img.icons8.com/?size=25&id=62856&format=png&color=ffffff)](https://github.com/baraa-elhajj)
-[![LinkedIn](https://img.icons8.com/?size=25&id=qNUNvR9aEWql&format=png&color=000000)](https://linkedin.com/in/baraa-elhajj)
-[![Email](https://img.icons8.com/?size=25&id=eBEo6FOQZ3v4&format=png&color=ffffff)](mailto:baraa.w.hajj@gmail.com)
-[![Portfolio](https://img.icons8.com/?size=25&id=89777&format=png&color=47C0FF)](https://baraa-elhajj.vercel.app/)
+## 👋 About me
 
+I'm a **full-stack engineer** and **AI engineer** working as a **freelancer**. I build web products end to end and put LLMs to work inside them.
+
+- 🧱 **Full stack:** React on the front, Node.js, Python and .NET behind it
+- 🧠 **AI engineering:** LLM integration into real applications and workflows
+- 🤖 **Agentic coding:** Claude Code, OpenCode, GitHub Copilot and oh-my-pi
+- 🤝 **Open to freelance work:** [tell me what you're building](mailto:baraa.w.hajj@gmail.com)
+
+## 🛠️ Tech stack
+
+**Frontend**
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+
+**Backend**
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-0A0A0A?style=for-the-badge&logo=express&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+
+**AI and agentic tooling**
+
+![LLM integration](https://img.shields.io/badge/LLM_Integration-7C3AED?style=for-the-badge)
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white)
+![OpenCode](https://img.shields.io/badge/OpenCode-111111?style=for-the-badge&logo=opencode&logoColor=white)
+![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-24292F?style=for-the-badge&logo=githubcopilot&logoColor=white)
+![oh-my-pi](https://img.shields.io/badge/oh--my--pi-222222?style=for-the-badge&logo=pi&logoColor=white)
+
+
+## 📊 GitHub stats
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg">
+  <img src="./assets/stats-light.svg" alt="GitHub statistics" width="49%">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/languages-dark.svg">
+  <img src="./assets/languages-light.svg" alt="Most used languages" width="49%">
+</picture>
+
+</div>
+
+## ⚡ Recent activity
+
+<!--START_SECTION:activity-->
+_This list fills in after the first workflow run._
+<!--END_SECTION:activity-->
+
+---
+
+<div align="center">
+
+**Have an idea that needs building?** [Let's talk.](mailto:baraa.w.hajj@gmail.com)
+
+</div>
